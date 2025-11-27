@@ -1,0 +1,20 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #6b8cc5;
+  align-items: center;
+}
+
+.back {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.icons a {
+  margin-left: 20px;
+  font-size: 26px;
+  text-decoration: none;
+}

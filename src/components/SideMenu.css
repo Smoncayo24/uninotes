@@ -1,0 +1,23 @@
+.side-menu {
+  width: 200px;
+  height: 100vh;
+  background: #6b8cc5;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.menu-btn {
+  display: block;
+  background: #ffd700;
+  padding: 10px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
